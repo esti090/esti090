@@ -1,6 +1,6 @@
 # Hola, soy Esti 👋
 
-Front-end developer en **Bilbao**. Me gusta construir interfaces claras, rápidas y accesibles, y pensar en producto: entender qué necesita el usuario antes de escribir código.
+Porduct designer (UX/UI) y Front-end developer en **Bilbao**. Me gusta construir interfaces claras, rápidas y accesibles, y pensar en producto: entender qué necesita el usuario antes de escribir código.
 
 <!-- TODO (Esti): 1 línea sobre tu formación o experiencia real. Ej.: "Formada en desarrollo web en <centro>, ahora especializándome en React y TypeScript." -->
 
